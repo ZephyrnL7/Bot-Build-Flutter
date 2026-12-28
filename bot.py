@@ -1,8 +1,8 @@
 import json, os, shutil, subprocess, time, zipfile, urllib.request
 from pathlib import Path
 
-TOKEN = os.environ["9037551404:AAGyoyVsK3FDbAllRbgoyeEJDqwbSqiAl7U"]
-OWNER = int(os.environ["7619622594"])
+TOKEN = os.environ["BOT_TOKEN"]
+OWNER = int(os.environ["OWNER_ID"])
 API = f"http://127.0.0.1:8081/bot{TOKEN}/"
 JOBS = Path("/opt/apkbot/jobs")
 OUT = Path("/var/lib/telegram-bot-api/out")  # mesti boleh dibaca server API
